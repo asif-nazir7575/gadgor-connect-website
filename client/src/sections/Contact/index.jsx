@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { Phone, Mail, MapPin, MessageCircle, Send, Instagram } from 'lucide-react'
 import { siteData } from '../../data/siteData'
 import './style.css'
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000'
+const API = import.meta.env.VITE_API_URL || ''
 export default function Contact() {
     const [form, setForm] = useState({ name: '', phone: '', area: '', message: '' })
     const [busy, setBusy] = useState(false), [error, setError] = useState('')
