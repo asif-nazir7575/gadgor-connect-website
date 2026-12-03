@@ -1,1 +1,149 @@
-.footer{background:#06172c;color:#a4b7c9;padding:65px 0 22px}.footer-top{display:grid;grid-template-columns:1.5fr .7fr 1.1fr 1fr;gap:40px;padding-bottom:45px}.brand-footer span{color:white}.brand-footer img{background:white}.footer-brand>p{font-size:12px;line-height:1.8;max-width:260px;color:#8ea5b9;margin:20px 0}.footer-social{display:inline-flex;align-items:center;gap:8px;color:#50c7f0;font-size:12px;font-weight:700}.footer h4{color:white;font:800 13px Manrope;margin:8px 0 20px}.footer-top>div:not(:first-child)>a{display:flex;align-items:center;gap:8px;color:#9eb2c4;font-size:11px;margin:13px 0}.footer-top a:hover{color:#54c8f1}.footer-cta{padding:20px;border-radius:17px;background:#102c49;align-self:start}.footer-wifi{width:38px;height:38px;border-radius:12px;background:#1a9fd8;color:white;display:grid;place-items:center}.footer-cta h4{margin:14px 0 5px}.footer-cta p{font-size:11px;color:#a0b4c7;margin:0 0 15px}.footer-cta .btn{font-size:10px;padding:11px 13px}.footer-bottom{border-top:1px solid #ffffff17;padding-top:20px;display:flex;justify-content:space-between;gap:15px;font-size:10px;color:#7890a6}.floating-wa{position:fixed;right:22px;bottom:22px;z-index:40;background:#16b86b;color:white;border-radius:40px;padding:12px 17px;display:flex;align-items:center;gap:9px;font-size:12px;font-weight:800;box-shadow:0 12px 30px #16b86b55}.wa-dot{width:8px;height:8px;background:white;border-radius:50%}@media(max-width:800px){.footer-top{grid-template-columns:1fr 1fr;gap:28px}}@media(max-width:500px){.footer-top{grid-template-columns:1fr}.footer-bottom{flex-direction:column}.floating-wa{right:14px;bottom:14px}}
+.footer {
+    background: #06172c;
+    color: #a4b7c9;
+    padding: 65px 0 22px
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr .7fr 1.1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px
+}
+
+.brand-footer span {
+    color: white
+}
+
+.brand-footer img {
+    width: 250px;
+    height: 250px;
+}
+
+.footer-brand>p {
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 260px;
+    color: #8ea5b9;
+    margin: 20px 0
+}
+
+.footer-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #50c7f0;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.footer h4 {
+    color: white;
+    font: 800 13px Manrope;
+    margin: 8px 0 20px
+}
+
+.footer-top>div:not(:first-child)>a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #9eb2c4;
+    font-size: 11px;
+    margin: 13px 0
+}
+
+.footer-top a:hover {
+    color: #54c8f1
+}
+
+.footer-cta {
+    padding: 20px;
+    border-radius: 17px;
+    background: #102c49;
+    align-self: start
+}
+
+.footer-wifi {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: #1a9fd8;
+    color: white;
+    display: grid;
+    place-items: center
+}
+
+.footer-cta h4 {
+    margin: 14px 0 5px
+}
+
+.footer-cta p {
+    font-size: 11px;
+    color: #a0b4c7;
+    margin: 0 0 15px
+}
+
+.footer-cta .btn {
+    font-size: 10px;
+    padding: 11px 13px
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff17;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 10px;
+    color: #7890a6
+}
+
+.floating-wa {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 40;
+    background: #16b86b;
+    color: white;
+    border-radius: 40px;
+    padding: 12px 17px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 12px 30px #16b86b55
+}
+
+.wa-dot {
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%
+}
+
+@media(max-width:800px) {
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px
+    }
+}
+
+@media(max-width:500px) {
+    .brand-footer img {
+    width: 150px;
+    height: 150px;
+}
+    .footer-top {
+        grid-template-columns: 1fr
+    }
+
+    .footer-bottom {
+        flex-direction: column
+    }
+
+    .floating-wa {
+        right: 14px;
+        bottom: 14px
+    }
+}
