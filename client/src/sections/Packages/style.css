@@ -1,0 +1,23 @@
+.packages{background:#fff}
+.package-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 auto 30px}
+.package-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #dceaf4;background:#f7fbfe;color:#60768b;border-radius:999px;padding:12px 19px;font:800 12px Manrope,sans-serif;cursor:pointer;transition:.2s}
+.package-tabs button.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 8px 22px #163b5b20}
+.package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.package-card{position:relative;background:#fff;border:1px solid #e5eef5;border-radius:20px;padding:27px 24px;box-shadow:0 10px 35px #163b5b0a;display:flex;flex-direction:column;min-height:390px}
+.package-card.featured{border:1.5px solid #159bd7;box-shadow:0 14px 38px #159bd71a}
+.package-tag{align-self:flex-start;padding:7px 10px;border-radius:999px;background:#e7f7ff;color:#1288bd;font:800 10px Manrope,sans-serif;letter-spacing:.04em}
+.package-card h3{font:800 19px Manrope,sans-serif;color:var(--navy);margin:19px 0 8px}
+.package-description{font-size:12px;line-height:1.7;color:#75869a;min-height:61px}
+.package-price{display:flex;align-items:baseline;gap:6px;margin:20px 0 6px;color:var(--navy)}
+.package-price strong{font:900 27px Manrope,sans-serif;letter-spacing:-.04em}
+.package-price span{font-size:11px;color:#8494a4}
+.package-speed{font-size:11px;font-weight:700;color:#159bd7;margin-bottom:16px}
+.package-card ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.package-card li{display:flex;align-items:center;gap:8px;font-size:11px;color:#687d90}
+.package-card li svg{color:#159bd7;flex:none}
+.package-btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 15px;border-radius:10px;background:var(--navy);color:#fff;text-decoration:none;font:800 12px Manrope,sans-serif;transition:.2s}
+.package-btn:hover{background:#159bd7;transform:translateY(-2px)}
+.package-note{display:flex;align-items:flex-start;justify-content:center;gap:8px;max-width:850px;margin:25px auto 0;text-align:center;color:#8797a8;font-size:11px;line-height:1.7}
+.package-note svg{flex:none;margin-top:1px;color:#159bd7}
+@media(max-width:850px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.package-grid{grid-template-columns:1fr}.package-card{min-height:0}.package-description{min-height:0}.package-tabs{display:grid;grid-template-columns:1fr;width:100%}.package-tabs button{width:100%}.package-note{text-align:left}}

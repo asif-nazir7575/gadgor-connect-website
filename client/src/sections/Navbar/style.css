@@ -1,0 +1,132 @@
+.navbar {
+    height: 82px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #ffffffdf;
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid #e9f0f6
+}
+
+.nav-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 26px
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 195px
+}
+
+.brand img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px
+}
+
+.brand span {
+    font: 800 15px Manrope;
+    color: var(--navy);
+    letter-spacing: -.04em
+}
+
+.brand b {
+    font-weight: 500
+}
+
+.brand small {
+    display: block;
+    font: 700 8px 'DM Sans';
+    letter-spacing: .2em;
+    color: #8090a3;
+    margin-top: 2px
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 700;
+    color: #52647a;
+    transition: color .2s
+}
+
+.nav-links a:hover {
+    color: #159bd7
+}
+
+.nav-cta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 16px;
+    background: var(--navy);
+    color: white;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    color: var(--navy)
+}
+
+@media(max-width:850px) {
+    .nav-links {
+        gap: 14px
+    }
+
+    .nav-links a {
+        font-size: 12px
+    }
+
+    .nav-cta {
+        display: none
+    }
+}
+
+@media(max-width:650px) {
+    .navbar {
+        height: 70px
+    }
+
+    .brand img {
+        width: 170px;
+        height: 170px
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 26px 24px;
+        box-shadow: 0 18px 24px #0b24401c;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 19px
+    }
+
+    .nav-links.open {
+        display: flex
+    }
+
+    .menu-toggle {
+        display: block
+    }
+}

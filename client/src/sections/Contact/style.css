@@ -1,0 +1,164 @@
+.contact {
+    background: linear-gradient(135deg, #071b35, #0a3153);
+    color: white
+}
+
+.contact-wrap {
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    gap: 75px;
+    align-items: center
+}
+
+.contact .section-title {
+    color: white
+}
+
+.contact .section-copy {
+    color: #a8bed0
+}
+
+.contact-list {
+    display: grid;
+    gap: 18px;
+    margin-top: 34px
+}
+
+.contact-list a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #43c2f0
+}
+
+.contact-list a>svg {
+    width: 42px;
+    height: 42px;
+    padding: 11px;
+    border-radius: 13px;
+    background: #ffffff12
+}
+
+.contact-list span {
+    display: grid;
+    gap: 4px
+}
+
+.contact-list small {
+    color: #8ca7bc;
+    font-size: 10px
+}
+
+.contact-list b {
+    color: white;
+    font-size: 13px
+}
+
+.inquiry-form {
+    background: white;
+    color: var(--navy);
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 25px 70px #0003
+}
+
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 25px
+}
+
+.form-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: #e7f7ff;
+    color: #149bd7;
+    display: grid;
+    place-items: center
+}
+
+.form-heading h3 {
+    font: 800 19px Manrope;
+    margin: 0 0 4px
+}
+
+.form-heading p {
+    margin: 0;
+    color: #8291a2;
+    font-size: 11px
+}
+
+.inquiry-form label {
+    display: grid;
+    gap: 8px;
+    margin: 15px 0;
+    font-size: 11px;
+    font-weight: 800;
+    color: #455b72
+}
+
+.inquiry-form input,
+.inquiry-form textarea {
+    width: 100%;
+    border: 1px solid #e3ebf2;
+    background: #f9fbfd;
+    border-radius: 10px;
+    padding: 13px 14px;
+    outline: none;
+    color: var(--navy);
+    font-size: 12px;
+    resize: vertical
+}
+
+.inquiry-form input:focus,
+.inquiry-form textarea:focus {
+    border-color: #159fdb;
+    box-shadow: 0 0 0 3px #159fdb18
+}
+
+.form-submit {
+    width: 100%;
+    margin-top: 5px
+}
+
+.form-submit:disabled {
+    opacity: .7;
+    cursor: wait
+}
+
+.form-privacy {
+    display: block;
+    text-align: center;
+    color: #94a1af;
+    font-size: 9px;
+    line-height: 1.5;
+    margin-top: 13px
+}
+
+.form-error {
+    color: #c0392b;
+    font-size: 11px
+}
+
+@media(max-width:800px) {
+    .contact-wrap {
+        grid-template-columns: 1fr;
+        gap: 40px
+    }
+
+    .contact-info {
+        text-align: center
+    }
+
+    .contact-info .section-copy {
+        margin-inline: auto
+    }
+
+    .contact-list {
+        max-width: 360px;
+        margin-inline: auto;
+        text-align: left
+    }
+}
