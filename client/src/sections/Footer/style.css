@@ -17,7 +17,7 @@
 
 .brand-footer img {
     width: 250px;
-    height: 250px;
+    height: 70px;
     background: white;
 }
 
@@ -133,7 +133,7 @@
 @media(max-width:500px) {
     .brand-footer img {
     width: 150px;
-    height: 150px;
+    height: 50px;
 }
     .footer-top {
         grid-template-columns: 1fr
